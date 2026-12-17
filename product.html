@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | MEVLAN99</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <a href="mevlan99.html" class="logo">MEVLAN<span>99</span></a>
+
+    <nav>
+        <a href="mevlan99.html">HOME</a>
+        <a class="active" href="products.html">PRODUCTS</a>
+        <a href="contact.html">CONTACT</a>
+    </nav>
+
+    <div class="header-actions">
+        <input type="text" id="headerSearch"
+               placeholder="Search products..."
+               oninput="filterProducts()">
+
+        
+    </div>
+</header>
+
+<section class="page-banner">
+    <p class="eyebrow">MEVLAN99 COLLECTION</p>
+    <h1>OUR <span>PRODUCTS.</span></h1>
+    <p>Discover the equipment that takes your gaming further.</p>
+</section>
+
+<section class="section">
+
+    <div class="shop-controls">
+        <div class="filters">
+
+            <button class="filter-btn active"
+                    onclick="setCategory('all',this)">ALL</button>
+
+            <button class="filter-btn"
+                    onclick="setCategory('pcs',this)">GAMING PCS</button>
+
+            <button class="filter-btn"
+                    onclick="setCategory('keyboards',this)">KEYBOARDS</button>
+
+            <button class="filter-btn"
+                    onclick="setCategory('mice',this)">MICE</button>
+
+            <button class="filter-btn"
+                    onclick="setCategory('monitors',this)">MONITORS</button>
+
+            <button class="filter-btn"
+                    onclick="setCategory('headsets',this)">HEADSETS</button>
+
+        </div>
+
+        <select id="sortProducts" onchange="filterProducts()">
+            <option value="default">SORT BY</option>
+            <option value="low">PRICE: LOW TO HIGH</option>
+            <option value="high">PRICE: HIGH TO LOW</option>
+            <option value="name">NAME: A TO Z</option>
+        </select>
+    </div>
+
+    <p id="productCount" class="product-count"></p>
+
+    <div class="products-grid" id="allProducts"></div>
+
+    <!-- GAMING PCS -->
+
+    <div style="margin-top:70px;">
+
+        <p class="eyebrow">MEVLAN99 PC COLLECTION</p>
+        <h2>GAMING PCS</h2>
+
+        <div class="products-grid">
+
+            <div class="product-card">
+                <img src="pc 1.png" alt="Gaming PC 1">
+                <div class="product-info">
+                    <span class="product-category">GAMING PC</span>
+                    <h3>ASTRO GAMING PC</h3>
+                    <p class="product-description">
+                        Powerful gaming PC for competitive gaming.
+                    </p>
+                    <span class="product-price">€1,499.00</span>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="pc 2.png" alt="Gaming PC 2">
+                <div class="product-info">
+                    <span class="product-category">GAMING PC</span>
+                    <h3>FIRE AXE GAMING PC</h3>
+                    <p class="product-description">
+                        High-performance PC for gaming and streaming.
+                    </p>
+                    <span class="product-price">€1,999.00</span>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="pc 3.png" alt="Gaming PC 3">
+                <div class="product-info">
+                    <span class="product-category">GAMING PC</span>
+                    <h3>DRAGON FLARE GAMING PC</h3>
+                    <p class="product-description">
+                        Ultimate gaming performance for competitive players.
+                    </p>
+                    <span class="product-price">€2,499.00</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- LOGITECH MICE -->
+
+    <div style="margin-top:70px;">
+
+        <p class="eyebrow">LOGITECH COLLECTION</p>
+        <h2>LOGITECH GAMING MICE</h2>
+
+        <div class="products-grid">
+
+            <div class="product-card">
+                <img src="logitech 1.png" alt="Logitech 1">
+                <div class="product-info">
+                    <span class="product-category">LOGITECH</span>
+                    <h3>LOGITECH 1</h3>
+                    <p class="product-description">
+                        Premium Logitech gaming mouse.
+                    </p>
+                    <span class="product-price">€129.00</span>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="logitech 2.png" alt="Logitech 2">
+                <div class="product-info">
+                    <span class="product-category">LOGITECH</span>
+                    <h3>LOGITECH 2</h3>
+                    <p class="product-description">
+                        High-performance Logitech gaming mouse.
+                    </p>
+                    <span class="product-price">€159.00</span>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="logitech g305 x.png" alt="Logitech G305 X">
+                <div class="product-info">
+                    <span class="product-category">LOGITECH</span>
+                    <h3>LOGITECH G305 X</h3>
+                    <p class="product-description">
+                        Wireless Logitech gaming mouse.
+                    </p>
+                    <span class="product-price">€69.00</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- RAZER KEYBOARDS -->
+
+    <div style="margin-top:70px;">
+
+        <p class="eyebrow">RAZER COLLECTION</p>
+        <h2>RAZER GAMING KEYBOARDS</h2>
+
+        <div class="products-grid">
+
+            <div class="product-card">
+                <img src="3579067-l-b.png" alt="Razer Huntsman Mini">
+                <div class="product-info">
+                    <span class="product-category">RAZER KEYBOARD</span>
+                    <h3>RAZER HUNTSMAN MINI</h3>
+                    <p class="product-description">
+                        Compact 60% gaming keyboard with fast optical switches.
+                    </p>
+                    <span class="product-price">€119.00</span>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="razer v3.png" alt="Razer V3 Keyboard">
+                <div class="product-info">
+                    <span class="product-category">RAZER KEYBOARD</span>
+                    <h3>RAZER V3</h3>
+                    <p class="product-description">
+                        High-performance Razer gaming keyboard.
+                    </p>
+                    <span class="product-price">€149.00</span>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="razer black.png" alt="Razer Black Keyboard">
+                <div class="product-info">
+                    <span class="product-category">RAZER KEYBOARD</span>
+                    <h3>RAZER BLACK</h3>
+                    <p class="product-description">
+                        Stylish black Razer gaming keyboard.
+                    </p>
+                    <span class="product-price">€139.00</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ALIENWARE MONITORS -->
+
+    <div style="margin-top:70px;">
+
+        <p class="eyebrow">ALIENWARE COLLECTION</p>
+        <h2>ALIENWARE GAMING MONITORS</h2>
+
+        <div class="products-grid">
+
+            <div class="product-card">
+                <img src="alienware240.png" alt="Alienware 240Hz Monitor">
+                <div class="product-info">
+                    <span class="product-category">ALIENWARE MONITOR</span>
+                    <h3>ALIENWARE 240HZ 24.5 INCH</h3>
+                    <p class="product-description">
+                        High-performance 24.5-inch gaming monitor
+                        with a smooth 240Hz refresh rate.
+                    </p>
+                    <span class="product-price">€299.00</span>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="alienware360.png" alt="Alienware 360Hz Monitor">
+                <div class="product-info">
+                    <span class="product-category">ALIENWARE MONITOR</span>
+                    <h3>ALIENWARE 360HZ 27 INCH</h3>
+                    <p class="product-description">
+                        Premium 27-inch gaming monitor with an
+                        ultra-smooth 360Hz refresh rate.
+                    </p>
+                    <span class="product-price">€599.00</span>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="alienware500.png" alt="Alienware 500Hz Monitor">
+                <div class="product-info">
+                    <span class="product-category">ALIENWARE MONITOR</span>
+                    <h3>ALIENWARE 500HZ 24.5 INCH</h3>
+                    <p class="product-description">
+                        Extreme-performance 24.5-inch gaming monitor
+                        designed for competitive esports gaming.
+                    </p>
+                    <span class="product-price">€899.00</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- HYPERX HEADPHONES -->
+
+    <div style="margin-top:70px;">
+
+        <p class="eyebrow">HYPERX COLLECTION</p>
+        <h2>HYPERX GAMING HEADSETS</h2>
+
+        <div class="products-grid">
+
+            <!-- HYPERX CLOUD II -->
+
+            <div class="product-card">
+                <img src="hyper cloud 2.png" alt="HyperX Cloud II Headset">
+
+                <div class="product-info">
+                    <span class="product-category">HYPERX HEADSET</span>
+                    <h3>HYPERX CLOUD II</h3>
+
+                    <p class="product-description">
+                        Comfortable gaming headset with immersive
+                        sound and a detachable microphone.
+                    </p>
+
+                    <span class="product-price">€89.00</span>
+                </div>
+            </div>
+
+            <!-- HYPERX CLOUD III -->
+
+            <div class="product-card">
+                <img src="hyper cloud 3.png" alt="HyperX Cloud III Headset">
+
+                <div class="product-info">
+                    <span class="product-category">HYPERX HEADSET</span>
+                    <h3>HYPERX CLOUD III</h3>
+
+                    <p class="product-description">
+                        Premium gaming headset with comfortable
+                        ear cushions and clear audio.
+                    </p>
+
+                    <span class="product-price">€119.00</span>
+                </div>
+            </div>
+
+            <!-- HYPERX CLOUD ALPHA -->
+
+            <div class="product-card">
+                <img src="hyperx_cloud_alpha_wireless_1_main_99b8c28d-57bd-42df-bc89-b1d776d5d1d5.png" alt="HyperX Cloud Alpha Wireless">
+
+                <div class="product-info">
+                    <span class="product-category">HYPERX HEADSET</span>
+                    <h3>HYPERX CLOUD ALPHA WIRELESS</h3>
+
+                    <p class="product-description">
+                        Wireless gaming headset with long battery
+                        life and immersive gaming audio.
+                    </p>
+
+                    <span class="product-price">€169.00</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <a href="mevlan99.html" class="logo">
+        MEVLAN<span>99</span>
+    </a>
+
+    <p>Your destination for gaming and technology.</p>
+
+    <div class="footer-links">
+        <a href="mevlan99.html">HOME</a>
+        <a href="products.html">PRODUCTS</a>
+        <a href="contact.html">CONTACT</a>
+    </div>
+
+    <p class="copyright">
+        © 2026 MEVLAN99. All rights reserved.
+    </p>
+
+</footer>
+
+
+
+</body>
+</html>

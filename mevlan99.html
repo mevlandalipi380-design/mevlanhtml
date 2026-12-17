@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MEVLAN99 | Gaming Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <a href="mevlan99.html" class="logo">MEVLAN<span>99</span></a>
+    <nav>
+        <a class="active" href="mevlan99.html">HOME</a>
+        <a href="product.html">PRODUCTS</a>
+        <a href="contact.html">CONTACT</a>
+    </nav>
+    <div class="header-actions">
+        <input type="text" id="headerSearch" placeholder="Search products..."
+               onkeydown="if(event.key==='Enter') searchProducts(this.value)">
+        <button class="cart-button" onclick="toggleCart()">
+            CART (<span id="cartCount">0</span>)
+        </button>
+    </div>
+</header>
+<section class="hero">
+    <div class="hero-content">
+        <p class="eyebrow">WELCOME TO MEVLAN99</p>
+        <h1>LEVEL UP YOUR <span>GAMING.</span></h1>
+        <p>Discover premium gaming PCs, powerful components
+        and the latest technology. Everything you need to
+        upgrade your setup, all in one place.</p>
+        <a href="products.html" class="main-btn">SHOP NOW →</a>
+    </div>
+    <div class="hero-image"></div>
+</section>
+<section class="section">
+    <div class="section-heading">
+        <div>
+            <p class="eyebrow">OUR COLLECTION</p>
+            <h2>FEATURED PRODUCTS</h2>
+        </div>
+        <a href="products.html" class="text-link">VIEW ALL →</a>
+    </div>
+    <div class="products-grid" id="featuredProducts"></div>
+</section>
+<section class="section categories-section">
+    <p class="eyebrow">EXPLORE OUR STORE</p>
+    <h2>WHAT WE SELL</h2>
+    <div class="category-grid">
+        <a href="products.html?category=pcs" class="category-card">
+            <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?w=600" alt="Gaming PC">
+            <h3>GAMING PCS</h3>
+            <span>EXPLORE →</span>
+        </a>
+        <a href="products.html?category=keyboards" class="category-card">
+            <img src="https://images.unsplash.com/photo-1595225476474-87563907a212?w=600" alt="Keyboard">
+            <h3>KEYBOARDS</h3>
+            <span>EXPLORE →</span>
+        </a>
+        <a href="products.html?category=mice" class="category-card">
+            <img src="https://images.unsplash.com/photo-1527814050087-3793815479db?w=600" alt="Gaming mouse">
+            <h3>GAMING MICE</h3>
+            <span>EXPLORE →</span>
+        </a>
+        <a href="products.html?category=monitors" class="category-card">
+            <img src="https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=600" alt="Monitor">
+            <h3>MONITORS</h3>
+            <span>EXPLORE →</span>
+        </a>
+        <a href="products.html?category=headsets" class="category-card">
+            <img src="https://images.unsplash.com/photo-1599669454699-248893623440?w=600" alt="Headset">
+            <h3>HEADSETS</h3>
+            <span>EXPLORE →</span>
+        </a>
+        <a href="products.html" class="category-card">
+            <img src="https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?w=600" alt="Gaming accessories">
+            <h3>ACCESSORIES</h3>
+            <span>EXPLORE →</span>
+        </a>
+    </div>
+</section>
+<section class="section why-section">
+    <p class="eyebrow">THE MEVLAN99 DIFFERENCE</p>
+    <h2>WHY CHOOSE US?</h2>
+    <div class="benefits">
+        <div class="benefit">
+            <h3>01 / PREMIUM QUALITY</h3>
+            <p>Carefully selected gaming products and technology.</p>
+        </div>
+        <div class="benefit">
+            <h3>02 / GREAT PRICES</h3>
+            <p>Quality gaming equipment at competitive prices.</p>
+        </div>
+        <div class="benefit">
+            <h3>03 / EASY SHOPPING</h3>
+            <p>A simple and convenient shopping experience.</p>
+        </div>
+        <div class="benefit">
+            <h3>04 / CUSTOMER SUPPORT</h3>
+            <p>We're here to help with your shopping questions.</p>
+        </div>
+    </div>
+</section>
+<section class="promo">
+    <p class="eyebrow">YOUR SETUP STARTS HERE</p>
+    <h2>BUILD YOUR DREAM<br>GAMING SETUP.</h2>
+    <a href="products.html" class="main-btn">EXPLORE PRODUCTS →</a>
+</section>
+<footer>
+    <a href="mevlan99.html" class="logo">MEVLAN<span>99</span></a>
+    <p>Your destination for gaming and technology.</p>
+    <div class="footer-links">
+        <a href="mevlan99.html">HOME</a>
+        <a href="products.html">PRODUCTS</a>
+        <a href="contact.html">CONTACT</a>
+    </div>
+    <p class="copyright">© 2026 MEVLAN99. All rights reserved.</p>
+</footer>
+<div id="cartPanel" class="cart-panel">
+    <div class="cart-header">
+        <h2>YOUR CART</h2>
+        <button onclick="toggleCart()">✕</button>
+    </div>
+    <div id="cartItems"></div>
+    <h3 class="cart-total">TOTAL: €<span id="cartTotal">0.00</span></h3>
+    <button class="main-btn checkout-btn" onclick="checkout()">CHECKOUT</button>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

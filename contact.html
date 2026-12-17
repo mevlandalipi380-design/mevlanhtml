@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | MEVLAN99</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <a href="mevlan99.html" class="logo">MEVLAN<span>99</span></a>
+    <nav>
+        <a href="mevlan99.html">HOME</a>
+        <a href="product.html">PRODUCTS</a>
+        <a class="active" href="contact.html">CONTACT</a>
+    </nav>
+    <div class="header-actions">
+        <button class="cart-button" onclick="toggleCart()">
+            CART (<span id="cartCount">0</span>)
+        </button>
+    </div>
+</header>
+<section class="page-banner">
+    <p class="eyebrow">WE ARE HERE TO HELP</p>
+    <h1>GET IN <span>TOUCH.</span></h1>
+    <p>Have a question? Contact the MEVLAN99 team.</p>
+</section>
+<section class="section contact-layout">
+    <div class="contact-info">
+        <p class="eyebrow">CONTACT INFORMATION</p>
+        <h2>LET'S TALK.</h2>
+        <p>Need help choosing a product? Have a question about our store? Send us a message.</p>
+        <div class="contact-detail">
+            <h3>EMAIL</h3>
+            <p>support@mevlan99.com</p>
+        </div>
+        <div class="contact-detail">
+            <h3>PHONE</h3>
+            <p>+383 44 000 000</p>
+        </div>
+        <div class="contact-detail">
+            <h3>LOCATION</h3>
+            <p>Pristina, Kosovo</p>
+        </div>
+        <div class="contact-detail">
+            <h3>FOLLOW US</h3>
+            <p>
+                <a href="https://instagram.com/" target="_blank">Instagram</a> |
+                <a href="https://tiktok.com/" target="_blank">TikTok</a> |
+                <a href="https://facebook.com/" target="_blank">Facebook</a>
+            </p>
+        </div>
+    </div>
+    <form class="contact-form" id="contactForm">
+        <h2>SEND US A MESSAGE</h2>
+        <label>FULL NAME</label>
+        <input type="text" name="name" placeholder="Your name" required>
+        <label>EMAIL ADDRESS</label>
+        <input type="email" name="email" placeholder="Your email" required>
+        <label>SUBJECT</label>
+        <input type="text" name="subject" placeholder="Message subject" required>
+        <label>MESSAGE</label>
+        <textarea name="message" rows="6" placeholder="Write your message..." required></textarea>
+        <button type="submit" class="main-btn">SEND MESSAGE →</button>
+        <p id="formMessage"></p>
+    </form>
+</section>
+<footer>
+    <a href="mevlan99.html" class="logo">MEVLAN<span>99</span></a>
+    <p>Your destination for gaming and technology.</p>
+    <div class="footer-links">
+        <a href="mevlan99.html">HOME</a>
+        <a href="products.html">PRODUCTS</a>
+        <a href="contact.html">CONTACT</a>
+    </div>
+    <p class="copyright">© 2026 MEVLAN99. All rights reserved.</p>
+</footer>
+<div id="cartPanel" class="cart-panel">
+    <div class="cart-header">
+        <h2>YOUR CART</h2>
+        <button onclick="toggleCart()">✕</button>
+    </div>
+    <div id="cartItems"></div>
+    <h3 class="cart-total">TOTAL: €<span id="cartTotal">0.00</span></h3>
+    <button class="main-btn checkout-btn" onclick="checkout()">CHECKOUT</button>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
